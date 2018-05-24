@@ -1,1 +1,1 @@
-<iframe src="https://github.com/pastly/simple-bw-scanner/issues?utf8=%E2%9C%93&q=is%3Aissue%7Cpr+involves%3Ajuga0+updated%3A2018-03-25..2018-03-31"></iframe>
+<iframe src="https://github.com/pastly/simple-bw-scanner/issues?utf8=%E2%9C93&q=is%3Aissue%7Cpr+involves%3Ajuga0+updated%3A2018-03-25..2018-03-31"></iframe>
